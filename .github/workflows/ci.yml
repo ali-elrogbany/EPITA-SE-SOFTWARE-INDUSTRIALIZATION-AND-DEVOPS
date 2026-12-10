@@ -19,7 +19,7 @@ jobs:
 
             - run: |
                   echo Docker username: ${{secrets.DOCKER_USERNAME}}
-                  echo Docker password: ${{secrets.DOCKER_PASSWORD}}
+                  echo Docker password: ${{vars.DOCKER_PASSWORD}}
 
             - run: |
                   python3 -m venv .venv
