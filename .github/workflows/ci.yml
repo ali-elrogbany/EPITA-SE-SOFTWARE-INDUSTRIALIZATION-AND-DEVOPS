@@ -1,4 +1,4 @@
-ame: Test and publish Flask by Ali ElRogbany
+name: Test and publish Flask by Ali ElRogbany
 
 on:
     pull_request:
