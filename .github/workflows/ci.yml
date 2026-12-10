@@ -58,4 +58,3 @@ jobs:
                   DIGEST=$(grep -oE 'digest: sha256:[a-f0-9]+' push.log | tail -1 | awk '{print $2}')
 
                   echo "Image digest: $DIGEST"
-                  echo "digest=$DIGEST" >> "$GITHUB_OUTPUT"
