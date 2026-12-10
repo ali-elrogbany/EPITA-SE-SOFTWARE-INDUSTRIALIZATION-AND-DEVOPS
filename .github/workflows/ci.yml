@@ -3,7 +3,7 @@ name: Test and publish Flask by Ali ElRogbany
 on:
     pull_request:
     push:
-        branches: [main]
+        branches: []
         tags: ["v*"]
 
 permissions:
